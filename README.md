@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**achourk/achourk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I’m Achour 👋
 
-Here are some ideas to get you started:
+### Building for the web, mobile, and the AI-powered future.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Paris, France
+
+</div>
+
+## About me
+
+I’m a developer who enjoys turning ideas into useful, polished digital products.
+
+- 🌐 Building web applications
+- 📱 Creating mobile experiences
+- 🤖 Exploring practical uses of AI
+- ✨ Always learning, experimenting, and shipping
+
+## Focused on
+
+`Web Development` · `Mobile Apps` · `AI Products` · `Thoughtful User Experiences`
+
+## Let’s connect
+
+I enjoy meeting curious builders, designers, and people creating ambitious things.
