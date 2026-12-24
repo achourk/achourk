@@ -1,26 +1,24 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/line-map-dark.svg">
+  <img src="assets/line-map-light.svg" width="100%" alt="Hey, I'm Achour, from Paris, France. A metro map of my work: Curiosity, E-commerce, Growth, Web, Mobile, AI, Shipped. A Mac apps branch calls at Livy, with Netrace under construction.">
+</picture>
 
-# Hey, I’m Achour 👋
+## 🚇 Welcome aboard
 
-### Building for the web, mobile, and the AI-powered future.
+I'm curious about what makes people click, buy, and come back. So I build things to find out: web apps, mobile experiences, Mac apps, and practical uses of AI.
 
-📍 Paris, France
+## 🚦 Service status
 
-</div>
+| Stop | What's there | Status |
+| :-- | :-- | :-- |
+| **[Livy](https://www.achour.me/projects/livy)** | A command center in your MacBook's notch: music, meetings, files, screenshots, quick answers | 🟢 Running · [get it here](https://github.com/achourk/Livy-releases) |
+| **[Netrace](https://www.achour.me/projects/netrace)** | A menu bar app that shows how much data your Mac moves, and which apps move it | 🚧 Under construction |
+| **Next idea** | Already on the platform, holding a coffee | 🟡 Slight delay |
 
-## About me
+## 🎫 Change here for
 
-I’m a developer who enjoys turning ideas into useful, polished digital products.
+[**achour.me**](https://achour.me) · [**LinkedIn**](https://www.linkedin.com/in/achourk/)
 
-- 🌐 Building web applications
-- 📱 Creating mobile experiences
-- 🤖 Exploring practical uses of AI
-- ✨ Always learning, experimenting, and shipping
+Curious builders, designers, and people making ambitious things ride free.
 
-## Focused on
-
-`Web Development` · `Mobile Apps` · `AI Products` · `Thoughtful User Experiences`
-
-## Let’s connect
-
-I enjoy meeting curious builders, designers, and people creating ambitious things.
+<sub>Please mind the gap between the idea and the deploy.</sub>
