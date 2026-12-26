@@ -1,31 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 470" role="img" aria-labelledby="t d">
 <title id="t">Achour's line map</title>
-<desc id="d">A metro-style map. The main line runs from Curiosity through E-commerce, Growth, Web, Mobile and AI to Shipped. A Mac apps branch leaves from Web and calls at Livy, with Netrace under construction.</desc>
-<style>.train{animation:r 17s cubic-bezier(.45,0,.55,1) infinite}@keyframes r{0.00%{transform:translateX(0px);opacity:1}7.60%{transform:translateX(0px);opacity:1}15.21%{transform:translateX(112px);opacity:1}20.91%{transform:translateX(112px);opacity:1}28.52%{transform:translateX(224px);opacity:1}34.22%{transform:translateX(224px);opacity:1}41.83%{transform:translateX(336px);opacity:1}47.53%{transform:translateX(336px);opacity:1}55.13%{transform:translateX(448px);opacity:1}60.84%{transform:translateX(448px);opacity:1}68.44%{transform:translateX(560px);opacity:1}74.14%{transform:translateX(560px);opacity:1}81.75%{transform:translateX(680px);opacity:1}93.92%{transform:translateX(680px);opacity:1}96.42%{transform:translateX(680px);opacity:0}97%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.train{animation:none}}</style>
+<desc id="d">Line A, the Achour Line: a metro-style map running from Curiosity through E-commerce, Growth, Web, Mobile and AI to Shipped. A Mac apps branch leaves from Web and calls at Livy (now running) and Netrace (under construction).</desc>
+<style>.train{animation:r 17s cubic-bezier(.45,0,.55,1) infinite}@keyframes r{0.00%{transform:translateX(0px);opacity:1}7.60%{transform:translateX(0px);opacity:1}15.21%{transform:translateX(112px);opacity:1}20.91%{transform:translateX(112px);opacity:1}28.52%{transform:translateX(224px);opacity:1}34.22%{transform:translateX(224px);opacity:1}41.83%{transform:translateX(336px);opacity:1}47.53%{transform:translateX(336px);opacity:1}55.13%{transform:translateX(448px);opacity:1}60.84%{transform:translateX(448px);opacity:1}68.44%{transform:translateX(560px);opacity:1}74.14%{transform:translateX(560px);opacity:1}81.75%{transform:translateX(680px);opacity:1}93.92%{transform:translateX(680px);opacity:1}96.42%{transform:translateX(680px);opacity:0}97%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:1}}.live{animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.train{animation:none}.live{animation:none}}</style>
 <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
-<circle cx="70" cy="62" r="34" fill="#e5532d"/><text x="70" y="78" text-anchor="middle" font-size="46" font-weight="700" fill="#fff">A</text>
-<text x="122" y="60" font-size="40" font-weight="700" fill="#f3f1ea">Hey, I’m Achour</text>
-<text x="123" y="90" font-size="21" fill="#a3abb8">Paris, France. This train stops at every idea.</text>
-<path d="M406 250L476 320Q496 340 524 340H610" fill="none" stroke="#58a6ff" stroke-width="12" stroke-linecap="round"/>
-<path d="M628 340H750" fill="none" stroke="#58a6ff" stroke-width="12" stroke-dasharray="14 12"/>
-<path d="M70 250H750" stroke="#e5532d" stroke-width="14" stroke-linecap="round"/>
-<circle cx="70" cy="250" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(68 222) rotate(-35)" font-size="22" font-weight="700" fill="#f3f1ea">Curiosity</text>
-<circle cx="182" cy="250" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(180 222) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">E-commerce</text>
-<circle cx="294" cy="250" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(292 222) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Growth</text>
-<circle cx="406" cy="250" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(404 222) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Web</text>
-<circle cx="518" cy="250" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(516 222) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Mobile</text>
-<circle cx="630" cy="250" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(628 222) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">AI</text>
-<circle cx="750" cy="250" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
-<text transform="translate(748 222) rotate(-35)" font-size="22" font-weight="700" fill="#f3f1ea">Shipped</text>
-<circle cx="610" cy="340" r="11" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/><text x="610" y="382" text-anchor="middle" font-size="22" font-weight="700" fill="#f3f1ea">Livy</text><text x="610" y="405" text-anchor="middle" font-size="17" fill="#a3abb8">now running</text>
-<circle cx="750" cy="340" r="11" fill="#0d1117" stroke="#f3f1ea" stroke-width="5" stroke-dasharray="5 4"/><text x="750" y="382" text-anchor="middle" font-size="22" font-weight="700" fill="#f3f1ea">Netrace</text><text x="750" y="405" text-anchor="middle" font-size="17" fill="#a3abb8">under construction</text>
-<text x="456" y="344" text-anchor="end" font-size="20" font-weight="700" fill="#58a6ff">Mac apps branch</text>
-<g class="train"><rect x="48" y="238" width="44" height="24" rx="8" fill="#f3f1ea"/><g fill="#0d1117"><rect x="54" y="244" width="9" height="9" rx="2"/><rect x="66" y="244" width="9" height="9" rx="2"/><rect x="78" y="244" width="9" height="9" rx="2"/></g></g>
+<circle cx="70" cy="68" r="36" fill="#e5532d"/><text x="70" y="85" text-anchor="middle" font-size="48" font-weight="700" fill="#fff">A</text>
+<text x="124" y="30" font-size="13" font-weight="700" letter-spacing="3" fill="#e5532d">LINE A · ACHOUR LINE</text>
+<text x="122" y="70" font-size="40" font-weight="700" fill="#f3f1ea">Hey, I’m Achour</text>
+<text x="124" y="101" font-size="20" fill="#a3abb8">Paris, France. Every idea is a stop.</text>
+<path d="M406 260L476 330Q496 350 524 350H610" fill="none" stroke="#58a6ff" stroke-width="12" stroke-linecap="round"/>
+<path d="M628 350H750" fill="none" stroke="#58a6ff" stroke-width="12" stroke-dasharray="14 12"/>
+<path d="M70 260H750" stroke="#e5532d" stroke-width="14" stroke-linecap="round"/>
+<circle cx="70" cy="260" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(68 232) rotate(-35)" font-size="22" font-weight="700" fill="#f3f1ea">Curiosity</text>
+<circle cx="182" cy="260" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(180 232) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">E-commerce</text>
+<circle cx="294" cy="260" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(292 232) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Growth</text>
+<circle cx="406" cy="260" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<circle cx="406" cy="260" r="4" fill="#f3f1ea"/>
+<text transform="translate(404 232) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Web</text>
+<circle cx="518" cy="260" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(516 232) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">Mobile</text>
+<circle cx="630" cy="260" r="10" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(628 232) rotate(-35)" font-size="22" font-weight="500" fill="#f3f1ea">AI</text>
+<circle cx="750" cy="260" r="15" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/>
+<text transform="translate(748 232) rotate(-35)" font-size="22" font-weight="700" fill="#f3f1ea">Shipped</text>
+<circle cx="610" cy="350" r="12" fill="#0d1117" stroke="#f3f1ea" stroke-width="5"/><text x="610" y="392" text-anchor="middle" font-size="22" font-weight="700" fill="#f3f1ea">Livy</text><circle class="live" cx="560" cy="410" r="4.5" fill="#3fb950"/><text x="572" y="416" font-size="16" fill="#3fb950">now running</text>
+<circle cx="750" cy="350" r="12" fill="#0d1117" stroke="#f3f1ea" stroke-width="5" stroke-dasharray="5 4"/><text x="750" y="392" text-anchor="middle" font-size="22" font-weight="700" fill="#f3f1ea">Netrace</text><text x="750" y="416" text-anchor="middle" font-size="16" fill="#d29922">under construction</text>
+<text x="458" y="336" text-anchor="end" font-size="20" font-weight="700" fill="#58a6ff">Mac apps branch</text>
+<text x="458" y="358" text-anchor="end" font-size="15" fill="#a3abb8">Swift · SwiftUI · native macOS</text>
+<g font-size="15" fill="#a3abb8">
+<path d="M70 452H94" stroke="#e5532d" stroke-width="7" stroke-linecap="round"/>
+<text x="104" y="457">Line A · skills &amp; craft</text>
+<path d="M320 452H344" stroke="#58a6ff" stroke-width="7" stroke-linecap="round"/>
+<text x="354" y="457">Mac apps branch · things I ship</text>
+</g>
+<g class="train"><rect x="48" y="248" width="44" height="24" rx="8" fill="#f3f1ea"/><g fill="#0d1117"><rect x="54" y="254" width="9" height="9" rx="2"/><rect x="66" y="254" width="9" height="9" rx="2"/><rect x="78" y="254" width="9" height="9" rx="2"/></g></g>
 </g>
 </svg>
